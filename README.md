@@ -1,59 +1,68 @@
+# GG Learning Labs — Organization Repository
+
+[![Website](https://img.shields.io/badge/Website-gglabs.study-C9A84C?style=flat-square)](https://gglabs.study)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+
+This repository maintains the public GitHub organization profile and serves as the central location for shared community documentation and standards for **Golden Gate Learning Labs (GG Labs)**.
+
+GG Labs is an independent, non-commercial initiative established in 2026, focused on self-directed learning, open-source engineering, research and collaboration.
+
+## Repository Structure
+
+| File or directory | Purpose |
+| --- | --- |
+| [`profile/README.md`](profile/README.md) | Public organization profile and branding |
+| `README.md` | Repository documentation |
+| [`LICENSE`](LICENSE) | Repository licensing terms |
+
+## Community Standards
+
+The following organization-wide resources are planned:
+
+- `CONTRIBUTING.md` — Contribution and collaboration guidelines
+- `CODE_OF_CONDUCT.md` — Community conduct standards
+- `SECURITY.md` — Responsible vulnerability reporting
+- `SUPPORT.md` — Support and communication channels
+- Issue and pull request templates
+
+Individual projects may define additional requirements in their own repositories.
+
+## Engineering & Research Principles
+
+- Clear, transparent technical documentation
+- Reproducible experiments and engineering workflows
+- Appropriate testing and version control
+- Responsible use of software and data
+- Transparent reporting of assumptions and limitations
+- Respect for attribution and licensing
+- Constructive technical collaboration
+
+## Maintainer
+
+**Mandeep Singh** — Founder & Lead Maintainer
+
+[GitHub](https://github.com/mandeep-iOS) · [LinkedIn](https://www.linkedin.com/in/mandeep-singh-50834219a/) · [ORCID](https://orcid.org/0009-0004-9183-8817)
+
+## Official Channels
+
+| Channel | Address |
+| --- | --- |
+| Website | [gglabs.study](https://gglabs.study) |
+| GitHub organization | [gglabs-study](https://github.com/gglabs-study) |
+| LinkedIn | [GG Learning Labs](https://www.linkedin.com/company/golden-gate-learning-labs/) |
+| General inquiries | [hello@gglabs.study](mailto:hello@gglabs.study) |
+| Research | [research@gglabs.study](mailto:research@gglabs.study) |
+| Contributions | [contribute@gglabs.study](mailto:contribute@gglabs.study) |
+| Founder correspondence | [mandeep@gglabs.study](mailto:mandeep@gglabs.study) |
+
+## License
+
+This repository is licensed under the MIT License. See [LICENSE](LICENSE) for details. Individual projects and third-party resources are governed by their respective licensing terms.
+
+---
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/gglabs-study/gglabs-site/main/banner.png" alt="Golden Gate Learning Labs Banner" width="100%" />
+  <strong>Golden Gate Learning Labs</strong><br />
+  Learn · Build · Explore · Collaborate<br />
+  <sub>Established 2026 · Canada</sub>
 </p>
-
-<h1 align="center">Golden Gate Learning Labs (GG Labs)</h1>
-
-<p align="center">
-  <strong>Learn • Build • Prepare • Return • Grow</strong><br />
-  <em>Open-Source R&D, Collaborative Engineering & Verifiable Proof-of-Work Hub</em>
-</p>
-
-<p align="center">
-  <a href="https://gglabs.study"><strong>Website (gglabs.study)</strong></a> •
-  <a href="https://github.com/gglabs-study"><strong>GitHub Organization</strong></a> •
-  <a href="https://orcid.org/0009-0004-9183-8817"><strong>Founder ORCID</strong></a> •
-  <a href="mailto:hello@gglabs.study"><strong>Contact Us</strong></a>
-</p>
-
----
-
-### About Golden Gate Learning Labs
-
-**Golden Gate Learning Labs (GG Labs)** is an open-source research, engineering, and collaborative learning hub welcoming **undergraduate students**, **independent researchers**, and **industry professionals** across **AI**, **Machine Learning**, **Neuro-Space**, and **Software Engineering** to publish case studies, share datasets, and build verifiable work together.
-
-* **Learn:** Master core algorithms, neural architectures, and modern systems engineering through open lab notes.
-* **Build:** Turn theory into deployed full-stack applications, native iOS tools, and reproducible ML pipelines.
-* **Prepare:** Document architecture decisions, benchmarks, and competition credentials publicly on GitHub and ORCID.
-* **Return:** Bridge career breaks with collaborative engineering sprints and peer-reviewed technical case studies.
-* **Grow:** Co-author open datasets, review community pull requests, and lead new interdisciplinary research tracks.
-
----
-
-### Open Research & Skillset Tracks
-
-| Track | Focus Areas | Core Stack & Methods |
-| :--- | :--- | :--- |
-| **Artificial Intelligence** | Agentic workflows, local RAG pipelines, and transparent LLM evaluations | `Python` · `FastAPI` · `Vector Search` · `Prompt & Eval Engineering` |
-| **Machine Learning** | Quantitative time-series modeling, anomaly detection, and edge inference | `PyTorch` · `Scikit-Learn` · `Core ML` · `GARCH Modeling` |
-| **Neuro-Space & Bio-Systems** | Space biology telemetry, closed-loop life support, and biosignal processing | `NASA Open Data` · `GeneLab / POWER` · `Simulation Modeling` |
-| **iOS & Full-Stack Cloud** | Native Apple ecosystem architecture and containerized cloud microservices | `Swift` · `SwiftUI` · `React` · `TypeScript` · `Docker` |
-
----
-
-### Contact & Collaboration Channels
-
-| Purpose | Email Address | When to Reach Out |
-| :--- | :--- | :--- |
-| **General Inquiries** | [hello@gglabs.study](mailto:hello@gglabs.study) | Partnerships, community questions, and general lab info |
-| **Research & Datasets** | [research@gglabs.study](mailto:research@gglabs.study) | Joint research proposals, benchmarks, and open-data collaborations |
-| **Project Submissions** | [contribute@gglabs.study](mailto:contribute@gglabs.study) | Submitting case studies, open-source PRs, or student/career-reentry work |
-| **Founder Direct** | [mandeep@gglabs.study](mailto:mandeep@gglabs.study) | Direct engineering, advisory, and leadership inquiries |
-
----
-
-### Maintainer & Verified Research Profile
-
-* **Founder & Lead Maintainer:** [Mandeep Singh (@mandeep-iOS)](https://github.com/mandeep-iOS)
-* **Research Profile (ORCID):** <a id="cy-effective-orcid-url" href="https://orcid.org/0009-0004-9183-8817" target="orcid.widget" rel="me noopener noreferrer"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" width="16" height="16" alt="ORCID iD icon"/> https://orcid.org/0009-0004-9183-8817</a>
-* **License:** Open-source projects and templates under `gglabs-study` are released under the **MIT License**.
